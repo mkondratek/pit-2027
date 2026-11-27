@@ -59,6 +59,7 @@ identyczny jak w pierwszej ustawie, więc wyliczeń to nie zmienia. Strona opisu
 
 **Weto.** 27.11.2026 prezydent odmówił podpisania ustawy z 5.11.2026 (druk 3293) — komunikat
 „Decyzje Prezydenta RP w sprawie ustaw": <https://www.prezydent.pl/aktualnosci/wydarzenia/decyzje-prezydenta-rp-w-sprawie-ustaw,130915>.
+Umotywowany wniosek o ponowne rozpatrzenie ustawy (PDF, 8 stron): <https://www.prezydent.pl/storage/file/core_files/2026/11/27/eff9f83f86b1960b6c120695a813a2c9/Wniosek%20Prezydenta%20RP%203293.pdf>.
 Ustawa wraca do Sejmu, który może ją uchwalić ponownie większością 3/5 głosów w obecności
 co najmniej połowy ustawowej liczby posłów (art. 122 ust. 5 Konstytucji). Tego samego dnia
 prezydent podpisał m.in. ustawę z druku 3137 (UD116) o tym samym tytule — to inna ustawa, bez
