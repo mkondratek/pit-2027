@@ -16,7 +16,7 @@ daje nic i kalkulator to wprost pokazuje.
 
 Strona: <https://pit.kondratek.pl>
 
-## Uchwalona, czeka na prezydenta — nie obowiązuje
+## Zawetowana 27.11.2026 — nie obowiązuje
 
 Repozytorium powstało 19.08.2026, gdy projektu ustawy jeszcze nie było i jedynym źródłem
 były komunikaty rządowe. **Projekt pojawił się na RCL 21.08.2026** jako `UD458` (Minister
@@ -28,8 +28,8 @@ a **22.10.2026 Sejm go uchwalił** (240 za, 58 przeciw, 135 wstrzymujących się
 Skala w kalkulatorze pochodzi z art. 27 ust. 1, a nie z konferencji prasowej — i została
 z tym tekstem zweryfikowana co do złotówki w punktach granicznych 130 000 i 150 000 zł.
 Sejm jej nie zmienił: poprawkę z progiem 180 000 zł odrzucono. Ale to wciąż **nie jest
-obowiązujące prawo**: druga ustawa (druk 3293, niżej) czeka na decyzję prezydenta, a poprawki
-Senatu do pierwszej — na Sejm. Przebieg prac:
+obowiązujące prawo**: drugą ustawę (druk 3293, niżej) prezydent zawetował 27.11.2026, a poprawki
+Senatu do pierwszej czekają na Sejm. Przebieg prac:
 <https://legislacja.rcl.gov.pl/projekt/12413754>, w Sejmie:
 <https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3147> i
 <https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3293>.
@@ -56,6 +56,14 @@ dnia do prezydenta (21 dni: podpis, weto albo Trybunał Konstytucyjny). Uzasadni
 po co drugi projekt. Art. 27 ust. 1 w tekście przekazanym prezydentowi (`3293_u3.pdf`) jest
 identyczny jak w pierwszej ustawie, więc wyliczeń to nie zmienia. Strona opisuje teraz druk 3293
 — razem z warunkiem i CIT, bo są w tym tekście.
+
+**Weto.** 27.11.2026 prezydent odmówił podpisania ustawy z 5.11.2026 (druk 3293) — komunikat
+„Decyzje Prezydenta RP w sprawie ustaw": <https://www.prezydent.pl/aktualnosci/wydarzenia/decyzje-prezydenta-rp-w-sprawie-ustaw,130915>.
+Ustawa wraca do Sejmu, który może ją uchwalić ponownie większością 3/5 głosów w obecności
+co najmniej połowy ustawowej liczby posłów (art. 122 ust. 5 Konstytucji). Tego samego dnia
+prezydent podpisał m.in. ustawę z druku 3137 (UD116) o tym samym tytule — to inna ustawa, bez
+zmiany skali. Druk 3147 z poprawkami Senatu (druk 3270) nadal czeka w Sejmie. Kalkulator
+pokazuje więc, co wynikałoby z zawetowanego tekstu; obowiązuje skala z 2026 r.
 
 To samo zastrzeżenie niesie sama strona — nie jest schowane w dokumentacji.
 

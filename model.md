@@ -27,7 +27,8 @@ scenariusza **2027 (proponowanego)**.
 > uchwalił ustawę**, a **27.10.2026 Senat wprowadził 8 poprawek** (szczegóły w A.7). Przed nią
 > głosowanie Sejmu nad poprawkami i prezydent. Równolegle **5.11.2026 Sejm uchwalił drugą
 > ustawę, druk nr 3293**, z identycznym art. 27 ust. 1 (oraz CIT i warunkiem, bez waloryzacji);
-> **6.11.2026 Senat przyjął ją bez poprawek i trafiła do prezydenta** (21 dni).
+> **6.11.2026 Senat przyjął ją bez poprawek i trafiła do prezydenta**, który **27.11.2026
+> odmówił jej podpisania (weto)**. Ustawa wraca do Sejmu (ponowne uchwalenie: 3/5 głosów).
 > Przebieg prac: <https://legislacja.rcl.gov.pl/projekt/12413754>,
 > <https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3147>,
 > <https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3293>
@@ -217,6 +218,7 @@ Szacowany wpływ podwyżki CIT: **~8,6 mld zł/rok**. Minister Domański: zmiany
 | 5–6.11.2026 | druk 3270 (poprawki Senatu do 3147) **nie był rozpatrywany** na 68. posiedzeniu Sejmu — w porządku tylko jako „ewentualne uchwały Senatu", bez sprawozdania FPB; brak głosowań w `votings/68` (1–97) `[PEWNE]` |
 | **6.11.2026** | **Senat przyjął ustawę z druku 3293 bez poprawek** `[PEWNE]` — senat.gov.pl, 68. posiedzenie Senatu, głosowanie nr 7 trzeciego dnia („Wniosek o przyjęcie ustawy bez poprawek"; druki senackie 914, 915, 915 A, 915 Z); API Sejmu (`processes/3293`: „Stanowisko Senatu: nie wniósł poprawek") |
 | **6.11.2026** | **przekazanie prezydentowi do podpisu** `[PEWNE]` — API Sejmu (`processes/3293`). Tekst `3293_u3.pdf` (ustawa z dnia 5 listopada 2026 r.) zgodny z drukiem 3293: art. 27 ust. 1 bez zmian, art. 5 ust. 2 (warunek), art. 2 (CIT 22%), art. 3 (ryczałt 250 tys. euro), danina 5% od 2.05.2028 (art. 5 ust. 3), wejście w życie 1.01.2027 (art. 7). Termin dla prezydenta: 21 dni od przedstawienia (art. 122 ust. 2 Konstytucji) — przy przedstawieniu 6.11 to **27.11.2026** `[NIEJASNE]` co do dnia doręczenia |
+| **27.11.2026** | **prezydent odmówił podpisania ustawy z druku 3293 (weto)** `[PEWNE]` — prezydent.pl, komunikat „Decyzje Prezydenta RP w sprawie ustaw" z 27.11.2026 (<https://www.prezydent.pl/aktualnosci/wydarzenia/decyzje-prezydenta-rp-w-sprawie-ustaw,130915>): podpisane ustawy z 5.11.2026 z druków 3137 (UD116, ten sam tytuł co 3293 — nie mylić), 3148 i 3159; odmowa podpisania: ustawa z 22.10.2026 o zdrowiu publicznym (druk 3155) i ustawa z 5.11.2026 z druku 3293. Dalej: ustawa wraca do Sejmu z umotywowanym wnioskiem; ponowne uchwalenie wymaga 3/5 głosów w obecności co najmniej połowy ustawowej liczby posłów, po czym prezydent podpisuje w 7 dni (art. 122 ust. 5 Konstytucji). `[NIEJASNE]` Uzasadnienia weta w dniu decyzji nie opublikowano; API Sejmu (`processes/3293`) jeszcze bez nowego etapu. Druk 3147 z poprawkami Senatu (3270) bez ruchu od 28.10 |
 
 Przebieg prac: <https://legislacja.rcl.gov.pl/projekt/12413754>.
 Wersja tekstu, na której oparty jest ten dokument: „Projekt z dnia 24 września 2026 r.",
