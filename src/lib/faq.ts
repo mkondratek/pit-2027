@@ -46,18 +46,19 @@ export const FAQ: Pytanie[] = [
   {
     pytanie: 'Czy to już pewne?',
     odpowiedz:
-      'Jeszcze nie. Ustawę (druk nr 3293) uchwalił Sejm 5 listopada 2026 r., a Senat przyjął ' +
-      'ją bez poprawek 6 listopada. Prezydent ma 21 dni, by ją podpisać, zawetować albo ' +
-      'skierować do Trybunału Konstytucyjnego. Dopóki nie zostanie ogłoszona w Dzienniku ' +
-      'Ustaw, nie obowiązuje.',
+      'Nie. 27 listopada 2026 r. prezydent odmówił podpisania ustawy (druk nr 3293), ' +
+      'uchwalonej przez Sejm 5 listopada i przyjętej przez Senat bez poprawek. Posłowie mogą ' +
+      'uchwalić ją ponownie większością 3/5 głosów. Bez tego nie wejdzie w życie i zostaje ' +
+      'dotychczasowa skala: 12% do 120 000 zł i 32% powyżej.',
   },
   {
     pytanie: 'Od kiedy zobaczę różnicę?',
     odpowiedz:
-      'Nowa skala dotyczy dochodów od 1 stycznia 2027 r.; za 2026 r. nic się nie zmienia. ' +
-      'Na umowie o pracę różnica pojawi się w wypłatach w 2027 r. od miesiąca, w którym ' +
-      'dochód od początku roku przekroczy 120 000 zł, więc zwykle nie od stycznia. Na umowie ' +
-      'zlecenia cały zysk wyjdzie w zeznaniu za 2027 r., składanym wiosną 2028 r.',
+      'Po wecie — na razie wcale. Gdyby ustawa weszła w życie w uchwalonym brzmieniu, nowa ' +
+      'skala objęłaby dochody od 1 stycznia 2027 r. Na umowie o pracę różnica pojawiłaby się ' +
+      'w wypłatach od miesiąca, w którym dochód od początku roku przekroczy 120 000 zł, więc ' +
+      'zwykle nie od stycznia. Na umowie zlecenia cały zysk wyszedłby w zeznaniu za 2027 r., ' +
+      'składanym wiosną 2028 r.',
   },
   {
     pytanie: 'Kto to policzył i skąd mam wiedzieć, że dobrze?',

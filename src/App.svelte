@@ -26,16 +26,16 @@
 <main>
   <header>
     <p class="zastrzezenie">
-      <strong>Uchwalona, czeka na prezydenta.</strong> Sejm i Senat przyjęły ustawę (druk
-      nr 3293) 5 i 6 listopada 2026 r. Prezydent ma 21 dni, by ją podpisać, zawetować albo
-      skierować do Trybunału Konstytucyjnego. Dopóki nie zostanie podpisana i ogłoszona,
-      nie obowiązuje.
+      <strong>Prezydent zawetował ustawę.</strong> 27 listopada 2026 r. odmówił podpisania
+      ustawy z nową skalą (druk nr 3293). Wraca ona do Sejmu, który może ją uchwalić ponownie
+      większością 3/5 głosów. Bez tego nie wejdzie w życie — kalkulator pokazuje, co by
+      zmieniła.
     </p>
 
     <h1>Ile zyskasz na zmianie PIT od 2027&nbsp;r.?</h1>
     <p class="podtytul">
-      Nowa skala podatkowa ma podnieść pierwszy próg ze 120&nbsp;000 do 130&nbsp;000&nbsp;zł i wstawić
-      pośrednią stawkę 24% do 150&nbsp;000&nbsp;zł. Sprawdź, co to znaczy dla Twojej wypłaty.
+      Nowa skala podatkowa podniosłaby pierwszy próg ze 120&nbsp;000 do 130&nbsp;000&nbsp;zł i wstawiła
+      pośrednią stawkę 24% do 150&nbsp;000&nbsp;zł. Sprawdź, co by to znaczyło dla Twojej wypłaty.
     </p>
   </header>
 
@@ -79,16 +79,18 @@
          `__DATA_BUDOWY__` zostaje tylko w stopce. -->
     <p>
       Projekt ustawy — <strong>UD458</strong>, Ministra Finansów i Gospodarki — opublikowano
-      21 sierpnia 2026 r. Ustawa, która trafiła do prezydenta, to <strong>druk nr 3293</strong>:
-      rząd złożył go 4 listopada, posłowie uchwalili 5 listopada (236 głosów za, 207 przeciw),
-      a 6 listopada Senat przyjął go bez poprawek. To drugi projekt z tą samą skalą — pierwszą
-      wersję (druk nr 3147) Sejm uchwalił 22 października, a Senat wniósł do niej poprawki,
-      nad którymi jeszcze nie głosowano. Nadal <strong>nie jest to obowiązujące prawo</strong>
-      — kalkulator pokazuje, co wynika z tekstu przekazanego prezydentowi. Skala wyżej pochodzi
-      z art. 27 ust. 1, który nie zmienił się na żadnym etapie prac — przebieg prac
+      21 sierpnia 2026 r. Ustawa, którą prezydent zawetował 27 listopada, to
+      <strong>druk nr 3293</strong>: rząd złożył go 4 listopada, posłowie uchwalili 5 listopada
+      (236 głosów za, 207 przeciw), a 6 listopada Senat przyjął go bez poprawek. To drugi projekt
+      z tą samą skalą — pierwszą wersję (druk nr 3147) Sejm uchwalił 22 października, a Senat
+      wniósł do niej poprawki, nad którymi jeszcze nie głosowano.
+      <strong>Nie jest to obowiązujące prawo</strong> — kalkulator pokazuje, co wynikałoby
+      z zawetowanego tekstu. Skala wyżej pochodzi z art. 27 ust. 1, który nie zmienił się na
+      żadnym etapie prac — przebieg prac
       <a href="https://legislacja.rcl.gov.pl/projekt/12413754">na RCL</a>
       i w Sejmie: <a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3293">druk 3293</a>,
-      <a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3147">druk 3147</a>.
+      <a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3147">druk 3147</a>;
+      decyzja prezydenta: <a href="https://www.prezydent.pl/aktualnosci/wydarzenia/decyzje-prezydenta-rp-w-sprawie-ustaw,130915">komunikat z 27 listopada</a>.
     </p>
 
     <!-- Strona opisuje ustawę w obecnym brzmieniu, nie jej historię. Warunek z art. 5 ust. 2
@@ -166,11 +168,12 @@
 
     <h3>Czy to już pewne?</h3>
     <p>
-      Jeszcze nie, ale został ostatni krok. Ustawę (druk nr 3293) uchwalił Sejm 5 listopada
-      2026 r., a dzień później Senat przyjął ją bez poprawek. Teraz decyduje prezydent: ma
-      21 dni, by ją podpisać, zawetować albo skierować do Trybunału Konstytucyjnego. Weto posłowie
-      mogą odrzucić większością 3/5 głosów. Dopóki ustawa nie zostanie ogłoszona w Dzienniku
-      Ustaw, nie obowiązuje nic.
+      Nie. 27 listopada 2026 r. prezydent odmówił podpisania ustawy (druk nr 3293), którą Sejm
+      uchwalił 5 listopada, a Senat dzień później przyjął bez poprawek. Wraca ona do posłów:
+      mogą uchwalić ją ponownie większością 3/5 głosów, przy obecności co najmniej połowy izby,
+      i wtedy prezydent ma 7 dni na podpis. W parlamencie pozostaje też pierwsza wersja
+      (druk nr 3147) z poprawkami Senatu. Dziś obowiązuje dotychczasowa skala: 12% do
+      120 000 zł i 32% powyżej.
     </p>
 
     <!-- Kwota „netto miesięcznie” to średnia z roku, a na etacie zysk przychodzi
@@ -179,13 +182,14 @@
          120 000 zł przekroczone w 10. miesiącu. Zlecenie: art. 41 ust. 1, stałe 12%. -->
     <h3>Od kiedy zobaczę różnicę?</h3>
     <p>
-      Nowa skala dotyczy dochodów od 1 stycznia 2027 r. — za 2026 r. nic się nie zmienia. Na
-      umowie o pracę różnica przyjdzie w wypłatach w 2027 r., ale nie od stycznia: pracodawca
-      zacznie pobierać mniej podatku dopiero od miesiąca, w którym Twój dochód od początku roku
+      Po wecie — na razie wcale. Gdyby ustawa weszła w życie w uchwalonym brzmieniu, nowa
+      skala objęłaby dochody od 1 stycznia 2027 r., a za 2026 r. nic by się nie zmieniło. Na
+      umowie o pracę różnica przyszłaby w wypłatach w 2027 r., ale nie od stycznia: pracodawca
+      zacząłby pobierać mniej podatku dopiero od miesiąca, w którym Twój dochód od początku roku
       przekroczy 120 000 zł. Im niższa pensja, tym później — przy 15 000 zł brutto mniej więcej
       od października. Kwota „miesięcznie” w kalkulatorze to średnia z całego roku. Na umowie
-      zlecenia zaliczki się nie zmieniają, a cały zysk wyjdzie w zeznaniu za 2027 r., składanym
-      wiosną 2028 r.
+      zlecenia zaliczki by się nie zmieniły, a cały zysk wyszedłby w zeznaniu za 2027 r.,
+      składanym wiosną 2028 r.
     </p>
 
     <h3>Kto to policzył i skąd mam wiedzieć, że dobrze?</h3>
