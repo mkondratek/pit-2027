@@ -90,7 +90,8 @@
       <a href="https://legislacja.rcl.gov.pl/projekt/12413754">na RCL</a>
       i w Sejmie: <a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3293">druk 3293</a>,
       <a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3147">druk 3147</a>;
-      decyzja prezydenta: <a href="https://www.prezydent.pl/aktualnosci/wydarzenia/decyzje-prezydenta-rp-w-sprawie-ustaw,130915">komunikat z 27 listopada</a>.
+      decyzja prezydenta: <a href="https://www.prezydent.pl/aktualnosci/wydarzenia/decyzje-prezydenta-rp-w-sprawie-ustaw,130915">komunikat z 27 listopada</a>
+      i <a href="https://www.prezydent.pl/storage/file/core_files/2026/11/27/eff9f83f86b1960b6c120695a813a2c9/Wniosek%20Prezydenta%20RP%203293.pdf">wniosek o ponowne rozpatrzenie ustawy</a> (PDF).
     </p>
 
     <!-- Strona opisuje ustawę w obecnym brzmieniu, nie jej historię. Warunek z art. 5 ust. 2
